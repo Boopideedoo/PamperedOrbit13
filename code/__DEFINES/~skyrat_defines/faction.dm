@@ -1,0 +1,5 @@
+#define RADIO_CHANNEL_FACTION "Faction"
+#define RADIO_KEY_FACTION "f"
+#define RADIO_TOKEN_FACTION ":f"
+
+#define FREQ_FACTION 1335
